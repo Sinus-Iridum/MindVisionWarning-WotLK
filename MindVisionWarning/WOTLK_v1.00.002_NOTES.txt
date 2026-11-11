@@ -1,0 +1,5 @@
+MindVisionWarning WotLK 3.3.5a v1.00.002 - GUI editbox visual fix
+
+- Reworked GUI editboxes to use a ButtonForge-style visible dark holder frame.
+- Avoids the WotLK InputBoxTemplate texture stretch/glitch and fixes invisible edit fields from v1.00.001.
+- Version bumped to 1.00.002.

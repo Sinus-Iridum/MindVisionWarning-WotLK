@@ -1,0 +1,29 @@
+MindVisionWarning WotLK 3.3.5a v1.01.000 - fancy GUI + vision skills
+
+GUI redesign
+- Rebuilt the standalone GUI with a dark skinned window, flat accent controls, left-side navigation, inline option groups, spell cards, and live status page.
+- Design patterns were studied from the supplied Skinner, kgPanels, and ElvUI archives, but this addon remains fully standalone and has no dependency on them or Ace3.
+- Blizzard Interface Options remains as a compact launcher.
+
+Vision skill expansion
+- Priest: Mind Vision (spell 2096).
+- Hunter: Eyes of the Beast (spell 1002).
+- Shaman: Far Sight (spell 6196).
+- Each skill can be enabled/disabled independently in the new Vision Skills page.
+- Detection uses localized GetSpellInfo names, channel events/UnitChannelInfo, and UnitBuff aura fallback for WotLK 3.3.5a.
+- Runtime combat monitoring is only registered on Priest, Hunter, and Shaman characters.
+
+Warnings
+- Default message is now {vision}: UNDER ATTACK! so the same warning works for every supported vision spell.
+- Existing users with the untouched old default MIND VISION: UNDER ATTACK! are migrated to the tokenized default; custom messages are preserved.
+- {vision} can be used in custom warning text.
+
+Slash additions
+- /mvw mindvision on/off
+- /mvw beast on/off
+- /mvw farsight on/off
+
+Versioning
+- Standard ## Version remains the original addon version 3.0.
+- Fork release version is ## X-Fork-Version: 1.01.000.
+- Public fork author/maintainer remains Sinus_Iridum.

@@ -1,0 +1,16 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/MindVisionWarning-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: MindVisionWarning
+## Notes: Strong visual/audio warning if attacked while using Priest Mind Vision, Hunter Eyes of the Beast, or Shaman Far Sight.
+## Author: Nerino1
+## Version: 3.0
+## SavedVariables: MindVisionWarningDB
+## X-Fork-Version: 1.01.001
+## X-MindVisionWarningBuild: WotLK 3.3.5a v1.01.001
+## X-Original-Author: Nerino1
+## X-Original-Version: 3.0
+## X-WotLK-Backport: Sinus_Iridum
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+MindVisionWarning.lua

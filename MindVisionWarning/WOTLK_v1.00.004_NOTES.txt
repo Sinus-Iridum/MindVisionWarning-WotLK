@@ -1,0 +1,20 @@
+MindVisionWarning WotLK 3.3.5a v1.00.004 - full bugfix pass
+
+Correctness / runtime fixes
+- Fixes COMBAT_LOG_EVENT_UNFILTERED parsing for the WoW 3.3.5a combat-log argument layout.
+- Tracks the newest attacker/reason before normal warning cooldown suppression, preventing stale attacker state.
+- Death warnings bypass the normal warning cooldown while still respecting the Enabled setting.
+- Manual Test Warning actions bypass Enabled and cooldown suppression, while still honoring the individual alert output toggles.
+- Registers high-frequency combat/runtime events only for Priest characters after PLAYER_LOGIN.
+- Prefers Blizzard's named RaidWarning sound and falls back to the explicit RaidWarning.wav path if the API call errors.
+
+GUI fixes
+- Live Status now refreshes every 0.25 seconds while the standalone GUI is visible.
+- Checkbox clicks no longer overwrite uncommitted cooldown, grace, or warning-text editbox contents.
+- GUI_Update is now local to the addon instead of creating a global namespace entry.
+- Center warning text is constrained to the alert frame for safer wrapping of long custom messages.
+
+Maintenance
+- Restores the missing v1.00.001 and v1.00.002 entries in the source/changelog history.
+- Preserves the v1.00.003 versioning convention: standard ## Version remains original 3.0; fork version is X-Fork-Version.
+- Environmental damage behavior is intentionally unchanged.

@@ -1,0 +1,56 @@
+MindVisionWarning for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/MindVisionWarning-WotLK
+
+v3.01.000
+- Updated .toc metadata:.
+
+v1.01.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.01.000
+- Rebuilt the settings window and extended remote vision warnings to Hunter and Shaman
+  abilities.
+
+v1.00.004
+- Fixes COMBAT_LOG_EVENT_UNFILTERED parsing for the WoW 3.3.5a combat-log argument
+  layout.
+- Restores the missing v1.00.001 and v1.00.002 entries in the source/changelog
+  history.
+- Tracks the newest attacker/reason before normal warning cooldown suppression,
+  preventing stale attacker state.
+
+v1.00.003
+- Restores the standard WoW TOC Version field to the verified original addon version:
+  3.0.
+- Updates X-MindVisionWarningBuild to WotLK 3.3.5a v1.00.003.
+- No functional gameplay or GUI changes.
+
+v1.00.002
+- Reworked GUI editboxes to use a ButtonForge-style visible dark holder frame.
+- Avoids the WotLK InputBoxTemplate texture stretch/glitch and fixes invisible edit
+  fields from v1.00.001.
+- Version bumped to 1.00.002.
+
+v1.00.001
+- Replaced InputBoxTemplate editboxes in the standalone GUI with custom dark framed
+  editboxes.
+- Added clearer text padding and focus highlighting.
+- Keeps the same current settings/functions from v1.00.000.
+
+v1.00.000
+- Adds a standalone draggable GUI opened with /mvw or /mvw gui.
+- Adds an Interface Options launcher panel.
+- Show attacker name.
+
+v3.0
+- Release details unavailable.
+
+v2.0
+- Release details unavailable.
+
+v1.0
+- Release details unavailable.
+

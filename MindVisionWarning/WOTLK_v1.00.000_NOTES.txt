@@ -1,0 +1,18 @@
+MindVisionWarning WotLK 3.3.5a v1.00.000 - full GUI
+
+- Adds a standalone draggable GUI opened with /mvw or /mvw gui.
+- Adds an Interface Options launcher panel.
+- GUI exposes all current functions/settings:
+  * Enabled
+  * Center-screen warning
+  * Raid-warning text
+  * Red screen flash
+  * Raid-warning sound
+  * Show attacker name
+  * Debug messages
+  * Cooldown seconds
+  * Mind Vision grace seconds
+  * Custom warning text
+  * Apply, Test Warning, Print Status, Reset
+- Existing slash commands remain available.
+- TOC metadata now preserves original author/version/reference info and adds maintained fork/backport metadata.

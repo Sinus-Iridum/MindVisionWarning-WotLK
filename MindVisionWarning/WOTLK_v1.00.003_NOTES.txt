@@ -1,0 +1,11 @@
+MindVisionWarning WotLK 3.3.5a v1.00.003 - versioning/metadata update
+
+- No functional gameplay or GUI changes.
+- Preserves the accepted v1.00.002 ButtonForge-style editbox build as the code base.
+- Restores the standard WoW TOC Version field to the verified original addon version: 3.0.
+- Stores our maintained fork release in X-Fork-Version: 1.00.003.
+- Updates X-MindVisionWarningBuild to WotLK 3.3.5a v1.00.003.
+- Uses Sinus_Iridum as public fork author and maintainer.
+- Preserves original author Nerino1 and original version 3.0.
+- Omits X-Original-Interface because the original upstream interface value is not verified.
+- Future fork archives use the (Forked-from-v3.0) filename tag.

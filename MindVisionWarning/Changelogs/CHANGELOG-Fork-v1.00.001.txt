@@ -1,0 +1,6 @@
+MindVisionWarning v1.00.001
+
+- Replaced InputBoxTemplate editboxes in the standalone GUI with custom dark framed
+  editboxes.
+- Added clearer text padding and focus highlighting.
+- Keeps the same current settings/functions from v1.00.000.

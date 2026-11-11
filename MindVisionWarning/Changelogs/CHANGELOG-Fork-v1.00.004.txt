@@ -1,0 +1,8 @@
+MindVisionWarning v1.00.004
+
+- Fixes COMBAT_LOG_EVENT_UNFILTERED parsing for the WoW 3.3.5a combat-log argument
+  layout.
+- Restores the missing v1.00.001 and v1.00.002 entries in the source/changelog
+  history.
+- Tracks the newest attacker/reason before normal warning cooldown suppression,
+  preventing stale attacker state.

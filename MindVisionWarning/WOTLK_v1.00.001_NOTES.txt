@@ -1,0 +1,5 @@
+MindVisionWarning WotLK 3.3.5a v1.00.001 - GUI editbox visual hotfix
+
+- Replaced InputBoxTemplate editboxes in the standalone GUI with custom dark framed editboxes.
+- Added clearer text padding and focus highlighting.
+- Keeps the same current settings/functions from v1.00.000.

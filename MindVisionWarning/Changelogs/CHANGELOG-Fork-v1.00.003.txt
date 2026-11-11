@@ -1,0 +1,6 @@
+MindVisionWarning v1.00.003
+
+- Restores the standard WoW TOC Version field to the verified original addon version:
+  3.0.
+- Updates X-MindVisionWarningBuild to WotLK 3.3.5a v1.00.003.
+- No functional gameplay or GUI changes.

@@ -1,0 +1,25 @@
+MindVisionWarning 3.0-wotlk-3
+
+Changed after live test feedback:
+- Keeps v2 detection that works on Warmane PvP hits/death.
+- Adds a large center-screen alert.
+- Adds a red screen flash.
+- Adds raid-warning sound.
+- Shows attacker name when the combat log provides one.
+- Adds SavedVariables and configuration commands.
+- Adds warning cooldown to avoid spam while multiple damage events arrive.
+
+Commands:
+/mvw test
+/mvw status
+/mvw on | /mvw off
+/mvw sound on/off
+/mvw flash on/off
+/mvw center on/off
+/mvw raidwarning on/off
+/mvw attacker on/off
+/mvw cooldown <seconds>
+/mvw grace <seconds>
+/mvw text <message>
+/mvw debug
+/mvw reset

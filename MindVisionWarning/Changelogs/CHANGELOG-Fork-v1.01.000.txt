@@ -1,0 +1,4 @@
+MindVisionWarning v1.01.000
+
+- Rebuilt the settings window and extended remote vision warnings to Hunter and Shaman
+  abilities.

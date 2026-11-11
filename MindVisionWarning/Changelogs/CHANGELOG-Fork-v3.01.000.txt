@@ -1,0 +1,3 @@
+MindVisionWarning v3.01.000
+
+- Updated .toc metadata:.

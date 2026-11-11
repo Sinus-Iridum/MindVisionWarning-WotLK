@@ -1,0 +1,17 @@
+1.01.000 - Fancy standalone GUI; added Hunter Eyes of the Beast and Shaman Far Sight monitoring with per-skill options.
+
+1.00.004 - Full bugfix pass: WotLK combat-log parsing, attacker/death state, test behavior, live GUI status, editbox preservation, sound fallback, namespace cleanup, priest-only event registration, and alert text bounds
+
+1.00.003 - Release metadata/versioning update: restore original ## Version 3.0, add X-Fork-Version, and set Sinus_Iridum as fork author/maintainer
+
+1.00.002 - ButtonForge-style GUI editboxes with visible dark holder frames
+
+1.00.001 - GUI editbox visual hotfix
+
+1.00.000 - First maintained fork build: full standalone GUI and Interface Options launcher
+
+3.0 - Updated for 9.0 PrePatch
+
+2.0 - Updated for 8.3
+
+1.0 - Initial Release
